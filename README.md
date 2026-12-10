@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/files/tree/files-851.100.3
+https://github.com/apple-oss-distributions/files/tree/files-974.120.2
 
 ## Updating Source
 
